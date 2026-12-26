@@ -16,7 +16,7 @@ Long-range target camera system for Android (works 100% offline over Wi-Fi — n
 - `1/10 MRAD` and `1/4 MOA` click adjustments
 - `Analysis`: `Group Size`, `Mean Radius`, `R95` / `R99`, `Combine Group`, and `Export PNG`
 - Portrait & 2-column landscape layout
-
+file:///c%3A/Users/Karl-Magnus/TargetCam/targetcam_a4_markers.png
 
 <img width="1600" height="920" alt="image" src="https://github.com/user-attachments/assets/8625e9d3-1805-45ce-b8b1-b7c1a7e3372b" />
 
