@@ -17,6 +17,10 @@ Long-range target camera system for Android (works 100% offline over Wi-Fi — n
 - `Analysis`: `Group Size`, `Mean Radius`, `R95` / `R99`, `Combine Group`, and `Export PNG`
 - Portrait & 2-column landscape layout
 
+
+<img width="1600" height="920" alt="image" src="https://github.com/user-attachments/assets/8625e9d3-1805-45ce-b8b1-b7c1a7e3372b" />
+
+
 ## Parts (500 m+ setup)
 
 - 2× Android phones (Android 8+)
@@ -29,4 +33,4 @@ Long-range target camera system for Android (works 100% offline over Wi-Fi — n
 
 > Never plug a phone or router into the **`PoE`** port of the injector — only the MikroTik antenna.
 
-<img width="1600" height="920" alt="image" src="https://github.com/user-attachments/assets/8625e9d3-1805-45ce-b8b1-b7c1a7e3372b" />
+
