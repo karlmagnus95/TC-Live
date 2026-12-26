@@ -28,3 +28,5 @@ Long-range target camera system for Android (works 100% offline over Wi-Fi — n
 - Cat5e/Cat6 Ethernet cables
 
 > Never plug a phone or router into the **`PoE`** port of the injector — only the MikroTik antenna.
+
+<img width="1600" height="920" alt="image" src="https://github.com/user-attachments/assets/8625e9d3-1805-45ce-b8b1-b7c1a7e3372b" />
