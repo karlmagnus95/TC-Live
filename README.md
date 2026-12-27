@@ -5,9 +5,11 @@ Long-range target camera system for Android (works 100% offline over Wi-Fi — n
 ## Features
 
 **TC Live** (`TC-Live-*.apk` — *camera at the target*)
-- Streams `1080p · 3 FPS` MJPEG video over Wi-Fi/Ethernet (port `8080`)
-- `1x` / `3x` lens lock + `1×–4×` digital zoom
+- Streams 1080p MJPEG video over Wi-Fi/Ethernet 
 - AF lock, flash, screen dim, and live A4/A3 marker preview
+
+<img width="3508" height="2480" alt="targetcam_a4_markers" src="https://github.com/user-attachments/assets/44c15f87-55c6-40cd-8397-54f5a55967f9" />
+
 
 **TargetCam** (`TargetCam-*.apk` — *viewer & analyzer*)
 - Connects directly to `http://<camera-ip>:8080/video` (or built-in camera)
@@ -15,15 +17,14 @@ Long-range target camera system for Android (works 100% offline over Wi-Fi — n
 - `Auto-Group` (one-shot or live diff with `Lock image`)
 - `1/10 MRAD` and `1/4 MOA` click adjustments
 - `Analysis`: `Group Size`, `Mean Radius`, `R95` / `R99`, `Combine Group`, and `Export PNG`
-- Portrait & 2-column landscape layout
-file:///c%3A/Users/Karl-Magnus/TargetCam/targetcam_a4_markers.png
+
 
 <img width="1600" height="920" alt="image" src="https://github.com/user-attachments/assets/8625e9d3-1805-45ce-b8b1-b7c1a7e3372b" />
 
 
 ## Parts (500 m+ setup)
 
-- 2× Android phones (Android 8+)
+- 2× Android phones
 - 2× **MikroTik SXTsq Lite5 (`RBSXTsq5nD`)** with included passive PoE injectors
 - 2× USB-C PD power banks (with 15 V support)
 - 2× **USB-C → DC 15 V (`5.5×2.1 mm`, center positive)** adapters
